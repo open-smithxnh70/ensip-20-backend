@@ -2,12 +2,7 @@ import { config } from 'dotenv'
 import { createConfig } from '@ponder/core'
 import { http } from 'viem'
 
-import {
-  ENSRegistry,
-  ETHRegistrarController,
-  NameWrapper,
-  PublicResolver,
-} from '../../abis'
+import { ENSRegistry, NameWrapper, PublicResolver } from '../../abis'
 
 config({
   path: process.env.ENV_FILE || '../../.env',
@@ -32,12 +27,6 @@ export default createConfig({
       network: 'arbitrum_sepolia',
       abi: ENSRegistry,
       address: '0x8d55e297c37993ebbd2e7a8d7688f7e5b35f1b50',
-      startBlock: 89197400,
-    },
-    ETHRegistrarController: {
-      network: 'arbitrum_sepolia',
-      abi: ETHRegistrarController,
-      address: '0x263c644d8f5d4bdb44cfab020491ec6fc4ca5271',
       startBlock: 89197400,
     },
     NameWrapper: {
